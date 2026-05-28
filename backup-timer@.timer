@@ -1,0 +1,10 @@
+# Replace {DIR1} and {DIR2} with your desired directories.
+[Unit]
+Description=Run backup on {DIR1} to {DIR2} %i.
+
+[Timer]
+OnCalendar=%i
+Persistend=true
+
+[Install]
+WantedBy=timers.target

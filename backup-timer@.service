@@ -1,0 +1,8 @@
+# Replace {DIR1} and {DIR2} with whatever you want.
+[Unit]
+Description=Backups {DIR1} to {DIR2}.
+
+[Service]
+Type=oneshot
+ExecStartPre=rm -rf {DIR2}/%i/*
+ExecStart=./backup-timer.py {DIR1} {DIR2} %i
