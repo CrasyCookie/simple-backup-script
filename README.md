@@ -9,3 +9,7 @@ destination/{timeframe}/{ISO 8601 time}
 ```
 Wherein `destination` is the one specified in the commandline, and
 `ISO 8601 time` is the backed-up file/directory.
+
+## Licence
+
+GPLv2 or later
